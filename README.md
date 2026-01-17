@@ -1,0 +1,1 @@
+# template_fsd__nextjs
